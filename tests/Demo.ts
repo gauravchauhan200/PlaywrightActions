@@ -15,5 +15,14 @@
     }
 
     login();
+     function login1()
+    {
+        console.log(loginTestData[0][0])
+        console.log(loginTestData[0][1])
+        console.log(loginTestData[1][1])
+    }
+
+    login1();
+
 
 

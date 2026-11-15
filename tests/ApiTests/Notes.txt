@@ -1,0 +1,51 @@
+
+
+Request<-----> API<-----> Response
+
+types of requests
+------------
+post (Create)
+get  (Retrieve)
+put (Update)
+patch (partially Update)
+delete  (Delete)
+
+
+New employee
+-------
+Post
+ - URL
+ - request payload (data)  -   static, external json, faker
+ - Authentication
+  - Headers
+  - parameters
+
+Response
+--------
+response payload (Data)
+	body (json)
+        status code/response codes - 200, 201, 301, 401......
+	status messages
+	response time
+	headers
+	cookies
+	schema
+        
+
+
+https://restful-booker.herokuapp.com
+
+
+
+
+responseBody.bookingid
+responseBody.booking.bookingDates.checkin
+
+
+
+
+
+
+
+
+
