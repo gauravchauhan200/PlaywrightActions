@@ -7,3 +7,4 @@ import { DateTime } from 'luxon';
 console.log(faker.person.firstName());
 console.log(faker.animal.bear());
 console.log(DateTime.now().toFormat("yyyy-MM-dd"));
+
