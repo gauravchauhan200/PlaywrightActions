@@ -70,7 +70,7 @@ import fs from 'fs';
         expect(updateResponse.status()).toBe(200)
         expect(updateResponse.statusText()).toBe("OK");
 
-        const updateBooking = await updateResponse.json();
+            const updateBooking = await updateResponse.json();
         console.log("Full update booking successfully",updateBooking);
 
 
